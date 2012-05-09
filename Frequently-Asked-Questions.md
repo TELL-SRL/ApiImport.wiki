@@ -74,6 +74,6 @@ The second parameter to importEntities specifies what kind of entity is imported
 2. Importing bundled products.
 3. Reindex products after they are imported.
 4. Automatic creation of dropdown attribute values.
-5. Useful events for enriching product entities from other Magento modules.
+5. Useful events for enriching your entities from other Magento modules.
 
 Additionally, ApiImport is 100% free from rewrites.
