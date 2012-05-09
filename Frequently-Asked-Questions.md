@@ -76,4 +76,4 @@ The second parameter to importEntities specifies what kind of entity is imported
 4. Automatic creation of dropdown attribute values.
 5. Useful events for enriching your entities from other Magento modules.
 
-Additionally, ApiImport is 100% free from rewrites.
+Additionally, ApiImport is 100% free from rewrites - making it upgrade-proof and reliable.
