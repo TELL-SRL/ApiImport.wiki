@@ -13,6 +13,8 @@ Additionally, ApiImport is 100% free from rewrites - making it upgrade-proof and
 ### Access it directly through Magento models
 
 ``` php
+<?php
+
 require_once 'app/Mage.php';
 
 Mage::init();
@@ -23,6 +25,8 @@ $api->importEntities($anArrayWithYourEntities, $entityType);
 ### Access it through the Magento Webservices API (any SOAP/XMLRPC capable language)
 
 ``` php
+<?php
+
 require_once 'app/Mage.php';
 
 Mage::init();
