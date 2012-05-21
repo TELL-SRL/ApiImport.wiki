@@ -81,6 +81,14 @@ The second parameter to importEntities specifies what kind of entity is imported
 2. ``Mage_ImportExport_Model_Export_Entity_Customer::getEntityTypeCode()``
 3. ... in the future, a category entity type.
 
+## Where can I see the results?
+
+As long as you have enabled developer mode (see index.php) and logging (see backend), ApiImport will write a log file every time it is run to:
+
+``var/log/api_import_YYYY_MM_DD_hh_mm_ss.log``
+
+There are plans to make this easily available through the backend.
+
 ## What Magento versions are supported by ApiImport?
 
 ApiImport is intentionally only compatible with **Magento 1.6+**.
