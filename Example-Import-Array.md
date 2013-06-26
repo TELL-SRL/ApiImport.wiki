@@ -1,6 +1,7 @@
 This is a quick example taken from: http://stackoverflow.com/questions/13837049/import-export-configurable-products-in-magento
 
-[code]
+```php
+<?php
 require_once 'app/Mage.php';
 
 Mage::init();
@@ -41,5 +42,4 @@ Mage::getModel('api_import/import_api')->importEntities(
     $entities, 
     Mage_ImportExport_Model_Export_Entity_Product::getEntityTypeCode()
 );
-
-[/code]
+```
