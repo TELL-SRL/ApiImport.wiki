@@ -14,4 +14,4 @@ Is it better to send all your products with only one Soap call or is it better t
 ![Graph benchmark](http://i.imgur.com/al0sPIK.png?1)
 
 You can notice that **you reach better performance sending bulk of 2500 rows** if you send more than 10K rows.   
-To import 100K rows sets approximately 11 minutes sending by group of 2500 rows with ApiImport instead of almost 6 days (if it can works) with default Magento Soap Api.
+To import 100K rows sets approximately 11 minutes sending by group of 2500 rows with ApiImport instead of almost 6 days (if it can work) with default Magento Soap Api.
