@@ -1,1 +1,2 @@
-Welcome to the ApiImport wiki!
+Supported Sync Types for ApiImport:
+ * [Categories](categories)
